@@ -5,10 +5,11 @@ import Link from 'next/link';
 import { FaArrowLeft } from 'react-icons/fa';
 import PropertyDetails from '@/components/PropertyDetails';
 
-const PropertyPage = async ({ params, searchParams }) => {
+const PropertyPage = async ({ params }) => {
     // id is a folder dynamic route parameter
+    const { id } = await params;
     await connectDB();
-    const property = await Property.findById(params.id).lean();
+    const property = await Property.findById(id).lean();
 
     return (
         <>
