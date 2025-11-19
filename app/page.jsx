@@ -1,12 +1,15 @@
-import Link from "next/link";
+import InfoBoxes from '@/components/InfoBoxes';
+import Hero from '@/components/Hero';
+import HomeProperties from '@/components/HomeProperties';
 
 const HomePage = () => {
-  return (
-    <div>
-      <h1 className="text-2xl font-poppins">Welcome</h1>
-      <Link href={{ pathname: "properties", query: { name: "test" } }}>Properties</Link>
-    </div>
-  );
+    return (
+        <>
+            <Hero />
+            <InfoBoxes />
+            <HomeProperties />
+        </>
+    );
 };
 
 export default HomePage;
